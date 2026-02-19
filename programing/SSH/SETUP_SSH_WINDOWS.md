@@ -4,6 +4,12 @@
 %USERPROFILE%\.ssh
 ```
 
+
+ЗАПУСТИТИ SSH AGENT
+```plaintext
+eval "$(ssh-agent -s)"
+```
+
 В Windows 10/11 OpenSSH вже вбудований.
 
 або PowerShell і введи:
@@ -54,6 +60,10 @@ Start-Service ssh-agent
 
 ```plaintext
 ssh-add $env:USERPROFILE\.ssh\id_ed25519
+```
+
+```plaintext
+ssh-add ~/.ssh/id_ed25519_github
 ```
 
 🔹 4️⃣ Скопіювати публічний ключ
