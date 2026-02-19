@@ -1,5 +1,9 @@
 🔹 1️⃣ Перевір чи є SSH
 
+```plaintext
+%USERPROFILE%\.ssh
+```
+
 В Windows 10/11 OpenSSH вже вбудований.
 
 або PowerShell і введи:
